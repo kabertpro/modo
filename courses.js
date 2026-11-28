@@ -15,7 +15,7 @@ window.MODO_COURSES = [
     lessons: [
       {
         title: "una muestra",
-        youtube: "https://youtu.be/YaNsH4otRnE"
+        youtube: "https://youtu.be/7qEbU3d2bGw"
       }
     ]
   },
