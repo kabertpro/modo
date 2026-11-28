@@ -70,7 +70,7 @@ const MODO_TV_ITEMS = [
     type: "video",
     title: "Video promocional 4",
     description: "Descubre las novedades de MODO.",
-    youtube: "K5W4WVkKSus"
+    youtube: "7qEbU3d2bGw"
   },
   
   
