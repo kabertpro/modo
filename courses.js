@@ -9,12 +9,12 @@ window.MODO_COURSES = [
     title: "Black Friday",
     category: "Arte y expresión",
     level: "Práctico",
-    description: "Descubre el arte de la guaripola, desarrolla tu coordinación y aprende técnicas y movimientos con estilo.",
-    cover: "assets/img/cursos/guaripola-pro.png",
+    description: "Descubre nuestras promociones por Black Friday.",
+    cover: "assets/img/cursos/promo01.jpg",
     symbol: "✦",
     lessons: [
       {
-        title: "Clase 1 · Técnica y movimiento",
+        title: "una muestra",
         youtube: "https://youtu.be/YaNsH4otRnE"
       }
     ]
